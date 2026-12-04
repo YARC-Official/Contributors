@@ -1113,5 +1113,16 @@
 		"Contributions": {
 			"YARC-Charters": [ "Charter" ]
 		}
+	},
+	{
+		"Name": "Zachary Shuford",
+		"Socials": {
+			"Github": "Pharylon",
+			"Discord": "Pharylon",
+			"Email": "zshuford@gmail.com"
+		},
+		"Contributions": {
+			"YARG": [ "Developer" ]
+		}
 	}
 ]
